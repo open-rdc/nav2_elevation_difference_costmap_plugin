@@ -99,8 +99,8 @@ private:
   std::atomic<bool> need_clear_{false};
 
 
-  static constexpr float kMinElevationDifference = 0.005f;
-  static constexpr float kMaxElevationDifference = 0.01f;
+  static constexpr float kMinElevationDifference = 0.01f;
+  static constexpr float kMaxElevationDifference = 0.02f;
   static constexpr unsigned char kMaxCost = 254;
 };
 
